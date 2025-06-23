@@ -1,98 +1,127 @@
-# Cuenta_Bancaria
+# 💳 Cuenta Bancaria
 
+[![Issues](https://img.shields.io/github/issues/Skorpion02/Cuenta_Bancaria?style=flat-square)](https://github.com/Skorpion02/Cuenta_Bancaria/issues)
+[![Forks](https://img.shields.io/github/forks/Skorpion02/Cuenta_Bancaria?style=flat-square)](https://github.com/Skorpion02/Cuenta_Bancaria/network/members)
+[![Stars](https://img.shields.io/github/stars/Skorpion02/Cuenta_Bancaria?style=flat-square)](https://github.com/Skorpion02/Cuenta_Bancaria/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/Skorpion02/Cuenta_Bancaria?style=flat-square)](https://github.com/Skorpion02/Cuenta_Bancaria/commits/main)
+[![License](https://img.shields.io/github/license/Skorpion02/Cuenta_Bancaria?style=flat-square)](LICENSE)
+[![Java](https://img.shields.io/badge/Java-11%2B-red?logo=java&style=flat-square)](#)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square&logo=github)](https://github.com/Skorpion02/Cuenta_Bancaria/pulls)
 
-## Clase Usuario
-Esta clase será la encargada de gestionar un único usuario. Éste se creará al
-inicio del programa leyendo datos por el teclado.
+---
 
-Ejemplo de datos correctos:
+> **A simple object-oriented Java console application to simulate a personal bank account, featuring user management, transaction recording, and exception handling.**
 
--Nombre: Alberto
+---
 
--Edad: 23
+## 🚀 Features
 
--El DNI deberá tener un formato concreto, está comprobación la realizará en la
-función setter, la cual devolverá un booleano conforme es correcto o no. Si el
-DNI es correcto quedará asignado.
+- **User Management:** Create and validate user data, including name, age, and Spanish DNI format.
+- **Account Operations:** Deposit (Ingreso) and withdraw (Gasto) money with real-time balance updates.
+- **Exception Handling:** Custom `GastoException` for insufficient funds—program continues gracefully.
+- **Transaction History:** Track and retrieve all income and expenses.
+- **Inheritance:** `Gasto` and `Ingreso` inherit from `Dinero`, promoting clean OOP design.
+- **Console Menu:** Interactive, step-by-step menu for user actions.
+- **Polished Output:** Clean, user-friendly string representations for all entities.
 
---Formato correcto:
+---
 
-• Los primeros 8 caracteres solo podrán ser numéricos.
+## 🏗️ Class Structure
 
-• El ultimo caracteres deberá ser una letra entre la A y la Z.
+- **Usuario:** Handles user data and DNI validation.
+- **Dinero:** Base class for all money movements.
+- **Ingreso & Gasto:** Represent income and expense, inherit from Dinero.
+- **Cuenta:** Manages user account, balance, and movement history.
+- **Main:** Application entry point, console menu, and control flow.
 
-• El guion entre los números y la letra es opcional admitiendo ambas
-posibilidades.
+---
 
-DNI: 78844112L
+## 📝 Example Usage
 
-DNI: 78844112-L
+1. **User Creation:**  
+   - Input: Name, Age, DNI (validated: 8 digits + 1 letter, optional dash)
+   - Example: `78844112L` or `78844112-L`
 
-Tendrá una función toString con la que devolver su contenido.
+2. **Account Actions:**  
+   - Add income: Updates balance
+   - Add expense: Checks balance, throws `GastoException` if insufficient funds
+   - View all incomes/expenses
+   - See current balance and user info
 
+3. **Menu Example:**  
+   ![Java](https://github.com/Skorpion02/Cuenta_Bancaria/blob/main/Java.jpg)
 
-## Clases Gasto e Ingreso:
+4. **Exit Message:**  
+   ```
+   Fin del programa.
+   Gracias por utilizar la aplicación.
+   ```
 
-Las clases Gasto e Ingreso heredan de la clase Dinero y tendrán un único constructor
-en el que se inicializarán los valores recibidos por parámetros.
-Además, tendrán una función toString con la que devolver su contenido.
+---
 
-## Clase Cuenta:
+## 🗂️ Project Structure
 
-Clase donde se gestionarán todos los movimientos de dinero tanto
-ingresos como gastos.
+```
+Cuenta_Bancaria/
+├── src/
+│   ├── Usuario.java
+│   ├── Dinero.java
+│   ├── Ingreso.java
+│   ├── Gasto.java
+│   ├── Cuenta.java
+│   ├── GastoException.java
+│   └── Main.java
+├── Java.jpg
+├── README.md
+```
 
-* Inicialmente (en el constructor) se recibirá el usuario que es dueño de la
-cuenta y el saldo inicial será de 0€.
+---
 
-* Al añadir un nuevo ingreso se sumará al saldo de la cuenta teniendo en
-esta variable nuestro dinero real, la función devolverá el saldo de la
-cuenta.
+## 💡 Getting Started
 
-* Al añadir un nuevo gasto se debe comprobar si se dispone de saldo
-suficiente, en caso contrario se deberá lanzar una nueva excepción del
-tipo GastoException(), pero el programa no debe finalizar. 
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Skorpion02/Cuenta_Bancaria.git
+   cd Cuenta_Bancaria
+   ```
 
-* Si se dispone de saldo suficiente se restará el importe del gasto y se devolverá el 
-saldo de la cuenta.
+2. **Compile and Run**
+   ```bash
+   javac src/*.java
+   java src.Main
+   ```
 
-* Las funciones getGastos y getIngresos nos devolverán todos los
-movimientos de un tipo u otro.
+3. **Follow prompts in the console menu.**
 
-* Tendrán una función toString con la que devolverá el usuario y su saldo.
+---
 
-## Clase Dinero
+## 🤝 Contributing
 
-La clase dinero será utilizada por ingreso y gasto que se 
-inicializarán los valores recibidos por parámetros.
+Contributions, ideas, and feature requests are welcome!
 
-## Main:
+- Check [issues](https://github.com/Skorpion02/Cuenta_Bancaria/issues)
+- Open a [pull request](https://github.com/Skorpion02/Cuenta_Bancaria/pulls)
+- ⭐ Star this repo to show support!
 
-La clase main será la que se ejecute al iniciar el programa y seguirá unos pasos
-definidos:
+---
 
-1. Creación del usuario y sus datos, el DNI no se establecerá hasta que se
-introduzca uno correcto, el orden de los datos será:
+## 📬 Contact
 
-a. Nombre
+- **Author:** [Skorpion02](https://github.com/Skorpion02)
+- **Repository:** [Cuenta_Bancaria](https://github.com/Skorpion02/Cuenta_Bancaria)
 
-b. Edad
+---
 
-c. DNI
+## 📝 License
 
-2. Creación de la cuenta
+This project is licensed under the [MIT License](LICENSE).
 
-3. Visualización del menú con las instrucciones tal y como se muestra en
-la siguiente figura:
+---
 
-![Java](https://github.com/Skorpion02/Cuenta_Bancaria/blob/main/Java.jpg)
+⭐️ **If you found this project helpful, please give it a star!**
 
-4. Cada acción realizará una operación donde se deberán de solicitar los
-datos si los necesitase.
+---
 
-5. Al finalizar la aplicación se deberá mostrar el mensaje (importante que
-sea igual al que se indica):
-
-Fin del programa.
-
-Gracias por utilizar la aplicación.
+<div align="center">
+  <b>Made with ❤️ by Skorpion02</b>
+</div>

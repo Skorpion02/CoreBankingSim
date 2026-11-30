@@ -1,16 +1,16 @@
 # 💳 Cuenta Bancaria
 
-[![Issues](https://img.shields.io/github/issues/Skorpion02/Cuenta_Bancaria?style=flat-square)](https://github.com/Skorpion02/Cuenta_Bancaria/issues)
-[![Forks](https://img.shields.io/github/forks/Skorpion02/Cuenta_Bancaria?style=flat-square)](https://github.com/Skorpion02/Cuenta_Bancaria/network/members)
-[![Stars](https://img.shields.io/github/stars/Skorpion02/Cuenta_Bancaria?style=flat-square)](https://github.com/Skorpion02/Cuenta_Bancaria/stargazers)
-[![Last Commit](https://img.shields.io/github/last-commit/Skorpion02/Cuenta_Bancaria?style=flat-square)](https://github.com/Skorpion02/Cuenta_Bancaria/commits/main)
-[![License](https://img.shields.io/github/license/Skorpion02/Cuenta_Bancaria?style=flat-square)](LICENSE)
+[![Issues](https://img.shields.io/github/issues/Skorpion02/CoreBankingSim?style=flat-square)](https://github.com/Skorpion02/CoreBankingSim/issues)
+[![Forks](https://img.shields.io/github/forks/Skorpion02/CoreBankingSim?style=flat-square)](https://github.com/Skorpion02/CoreBankingSim/network/members)
+[![Stars](https://img.shields.io/github/stars/Skorpion02/CoreBankingSim?style=flat-square)](https://github.com/Skorpion02/CoreBankingSim/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/Skorpion02/CoreBankingSim?style=flat-square)](https://github.com/Skorpion02/CoreBankingSim/commits/main)
+[![License](https://img.shields.io/github/license/Skorpion02/CoreBankingSim?style=flat-square)](LICENSE)
 [![Java](https://img.shields.io/badge/Java-11%2B-red?logo=java&style=flat-square)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square&logo=github)](https://github.com/Skorpion02/Cuenta_Bancaria/pulls)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square&logo=github)](https://github.com/Skorpion02/CoreBankingSim/pulls)
 
 ---
 
-> **A simple object-oriented Java console application to simulate a personal bank account, featuring user management, transaction recording, and exception handling.**
+> **A simple object-oriented Java console application to simulate a personal bank account, featuring user creation, transaction recording, and exception handling.**
 
 ---
 
@@ -22,7 +22,6 @@
 - **Transaction History:** Track and retrieve all income and expenses.
 - **Inheritance:** `Gasto` and `Ingreso` inherit from `Dinero`, promoting clean OOP design.
 - **Console Menu:** Interactive, step-by-step menu for user actions.
-- **Polished Output:** Clean, user-friendly string representations for all entities.
 
 ---
 
@@ -39,17 +38,17 @@
 ## 📝 Example Usage
 
 1. **User Creation:**  
-   - Input: Name, Age, DNI (validated: 8 digits + 1 letter, optional dash)
+   - Input: Name, Age, DNI (validated format: 8 digits + 1 uppercase letter, optional dash)
    - Example: `78844112L` or `78844112-L`
 
 2. **Account Actions:**  
    - Add income: Updates balance
    - Add expense: Checks balance, throws `GastoException` if insufficient funds
    - View all incomes/expenses
-   - See current balance and user info
+   - See current balance
 
 3. **Menu Example:**  
-   ![Java](https://github.com/Skorpion02/Cuenta_Bancaria/blob/main/Java.jpg)
+   ![Java](https://github.com/Skorpion02/CoreBankingSim/blob/main/Java.jpg)
 
 4. **Exit Message:**  
    ```
@@ -62,15 +61,14 @@
 ## 🗂️ Project Structure
 
 ```
-Cuenta_Bancaria/
-├── src/
-│   ├── Usuario.java
-│   ├── Dinero.java
-│   ├── Ingreso.java
-│   ├── Gasto.java
-│   ├── Cuenta.java
-│   ├── GastoException.java
-│   └── Main.java
+CoreBankingSim/
+├── Usuario.java
+├── Dinero.java
+├── Ingreso.java
+├── Gasto.java
+├── Cuenta.java
+├── GastoException.java
+├── Main.java
 ├── Java.jpg
 ├── README.md
 ```
@@ -81,14 +79,14 @@ Cuenta_Bancaria/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Skorpion02/Cuenta_Bancaria.git
-   cd Cuenta_Bancaria
+   git clone https://github.com/Skorpion02/CoreBankingSim.git
+   cd CoreBankingSim
    ```
 
 2. **Compile and Run**
    ```bash
-   javac src/*.java
-   java src.Main
+   javac *.java
+   java Main
    ```
 
 3. **Follow prompts in the console menu.**
@@ -99,8 +97,8 @@ Cuenta_Bancaria/
 
 Contributions, ideas, and feature requests are welcome!
 
-- Check [issues](https://github.com/Skorpion02/Cuenta_Bancaria/issues)
-- Open a [pull request](https://github.com/Skorpion02/Cuenta_Bancaria/pulls)
+- Check [issues](https://github.com/Skorpion02/CoreBankingSim/issues)
+- Open a [pull request](https://github.com/Skorpion02/CoreBankingSim/pulls)
 - ⭐ Star this repo to show support!
 
 ---
@@ -108,7 +106,7 @@ Contributions, ideas, and feature requests are welcome!
 ## 📬 Contact
 
 - **Author:** [Skorpion02](https://github.com/Skorpion02)
-- **Repository:** [Cuenta_Bancaria](https://github.com/Skorpion02/Cuenta_Bancaria)
+- **Repository:** [CoreBankingSim](https://github.com/Skorpion02/CoreBankingSim)
 
 ---
 
